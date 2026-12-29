@@ -1,6 +1,6 @@
 ---
 name: forecast-error-analysis
-description: Use when a time-series forecasting model has been trained and backtested and you need to understand where and why it is wrong and what to change beyond tuning its parameters. Use it on any forecast-vs-fact table from rolling-origin or other backtest validation, at any stage of an experiment cycle, including when asked for "error analysis", "residual analysis", "why is the forecast off for these series" "what should we try next to improve the model", "which features to add", "why is there a bias", also when only forecasts and actuals are available, or in Russian: "разбор ошибок прогноза", "почему прогноз ошибается", "какие фичи добавить".
+description: 'Use when a time-series forecasting model has been trained and backtested and you need to understand where and why it is wrong and what to change beyond tuning its parameters. Use it on any forecast-vs-fact table from rolling-origin or other backtest validation, at any stage of an experiment cycle, including when asked for "error analysis", "residual analysis", "why is the forecast off for these series" "what should we try next to improve the model", "which features to add", "why is there a bias", also when only forecasts and actuals are available, or in Russian: "разбор ошибок прогноза", "почему прогноз ошибается", "какие фичи добавить".'
 ---
 
 # Forecast error analysis
