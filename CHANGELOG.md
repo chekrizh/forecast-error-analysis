@@ -2,6 +2,8 @@
 
 ## 0.2.0 (2026-12-29)
 
+Public release fixes: the Scale line names the history file when it was used; the history consistency check says "not checked" when the two files share no dates; tests clean their temp folder.
+
 Changes against fea-report 0.1, after an independent review of the code against the protocol.
 
 Tests: `tests/test_review.py`

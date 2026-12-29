@@ -1,5 +1,4 @@
-"""Small tests for the fixes and additions of the review. Run: python -I -m pytest -q unit_tests (from code-fixed),
-or python -I unit_tests/test_review.py. Every test builds its own small backtest with a fixed seed."""
+"""Small tests for the fixes and additions of the review. Run from the repository root: python -I -m pytest -q tests. Every test builds its own small backtest with a fixed seed."""
 import json
 import os
 import sys
@@ -18,6 +17,8 @@ from fea_lib.engine import Ctx  # noqa: E402
 from fea_lib.load import parse_time  # noqa: E402
 
 TMP = tempfile.mkdtemp(prefix="fea_test_")
+import atexit, shutil  # noqa: E402
+atexit.register(shutil.rmtree, TMP, True)
 
 
 def make(S=8, O=8, H=14, stride=14, seed=0, start="2023-01-02", noise=0.05, effect=None, hist_days=120):

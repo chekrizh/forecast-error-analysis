@@ -3,7 +3,6 @@
 *One worked example of level, not a rule. Your data and errors will differ.*
 **Kind of case:** a missing relation (a leading series and a spread). **Outcome:** confirmed, modest gain.
 Negative counterpart: `relations-negative.md` (siblings carried no shared signal).
-Code: not published yet (study `13-relations-positive`).
 
 > **Hygiene.** The split was fixed by target date before any residual; `PREDICTION_retail.txt`
 > was written before the held-out run. But this dataset was the **third** attempt, chosen after

@@ -3,7 +3,6 @@
 *One worked example of level, not a rule. Your data and errors will differ.*
 **Kind of case:** suspected missing relations; turned out to be a noisy fact. **Outcome:** rejected.
 Positive counterpart: `relations-positive.md` (a leading series and a spread).
-Code: not published yet (study `03-relations-between-series`).
 
 **Data.** Australian domestic tourism: monthly visitor nights, 304 series (76 regions × 4 travel purposes), 1998–2016. Each series has a parent, "same state, same purpose". The median series has 27 nights a month, the smallest 0.4; 18% of months are zero.
 

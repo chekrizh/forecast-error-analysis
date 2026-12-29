@@ -2,7 +2,6 @@
 
 *One worked example of level, not a rule. Your data and errors will differ.*
 **Kind of case:** the model answers a different question than the decision needs. **Outcome:** confirmed.
-Code: not published yet (study `02-wrong-task-zeros`).
 
 **Data.** M5 (Walmart), one store, 1,200 random items, daily units. Half the items sell on fewer than 4 days in 10. Forecast 28 days ahead from 8 rolling origins: 4 for discovery, 4 held out.
 

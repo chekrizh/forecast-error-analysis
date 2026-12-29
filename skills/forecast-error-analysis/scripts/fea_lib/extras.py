@@ -402,7 +402,8 @@ def identity_checks(d, info, R, hist_info=None):
                         + ("" if k <= 0.5 else ": the forecast does not use the newer data")))
     if hist_info:
         k = hist_info["points_where_actual_differs"]
-        out.append(_row("the actual in the backtest equals the history file", "ok" if k == 0 else "WARNING",
+        out.append(_row("the actual in the backtest equals the history file",
+                        "not checked" if hist_info["points_in_both"] == 0 else ("ok" if k == 0 else "WARNING"),
                         f"{hist_info['points_in_both']} points in both files, {k} differ"))
     return out
 

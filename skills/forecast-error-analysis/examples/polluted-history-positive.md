@@ -3,7 +3,6 @@
 *One worked example of level, not a rule. Your data and errors will differ.*
 **Kind of case:** the fact is not what we think. **Outcome:** confirmed, large gain.
 Negative counterpart: `polluted-history-negative.md` (the pollution was real but not the limit).
-Code: not published yet (study `11-polluted-history-positive`).
 
 > **Read with the failed first attempt.** The author first tried Wikipedia page views, where
 > sudden spikes looked like pollution. They were real attention (news) that decays. Repairing
@@ -11,9 +10,9 @@ Code: not published yet (study `11-polluted-history-positive`).
 > there and a glitch here. "Polluted" was proven against the data in both cases, not assumed.
 >
 > **Hygiene.** The split was fixed by target date (held-out targets all later than discovery);
-> the form was chosen on discovery; `PREDICTION.txt` was written before the held-out run. One
+> the form was chosen on discovery; a prediction file was written before the held-out run. One
 > caveat: the anomaly detector's cut was chosen partly by checking it against the [flag] zeros
-> (`peek_det.py`), which most real data would not have.
+> (a separate detection script), which most real data would not have.
 
 **Data.** METR-LA: freeway speed from 207 road sensors, March–June 2012, 5-minute readings averaged to hourly mph. Forecast the next 12 hours. Nothing marks a broken reading: a dropout is stored as 0, and a part-hour dropout just gives a low hourly mean. Exact-zero 5-minute readings are used **only to check** findings (**[flag]**).
 
@@ -74,7 +73,7 @@ The model does not know that a collapse is a missing reading. Forms (B chosen on
 Discovery zone MAE: A 5.06, B 4.17, C 4.80, D 10.74. D was worse than the baseline: with polluted targets, repaired lags hide the "outage in progress" signal the model leans on.
 
 ## 7. Prediction before the test
-From `PREDICTION.txt`: B takes the zone from 10–12 to 4–5; outside to about 3–3.3; history repair adds about 0.6–1.0 in the zone over A; tuning improves the zone by ≤1; C between A and B; D worse than baseline. "If 1–3 do not hold, the hypothesis is rejected."
+From the prediction written before the run: B takes the zone from 10–12 to 4–5; outside to about 3–3.3; history repair adds about 0.6–1.0 in the zone over A; tuning improves the zone by ≤1; C between A and B; D worse than baseline. "If 1–3 do not hold, the hypothesis is rejected."
 
 ## 8. Held-out test
 MAE on normal target hours (zone = 37.7% of rows):

@@ -3,7 +3,6 @@
 *One worked example of level, not a rule. Your data and errors will differ.*
 **Kind of case:** a weak segment; the knowledge turned out not to exist yet. **Outcome:** rejected.
 Positive counterpart: `newcomers-positive.md`.
-Code: not published yet (study `05-weak-segment-newcomers`).
 
 > **Held-out hygiene, read first.** This example is weaker as evidence than the others.
 > (1) The zone tables were printed for discovery and held-out origins in the same run, so the

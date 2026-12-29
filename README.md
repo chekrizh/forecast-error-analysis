@@ -34,8 +34,11 @@ By hand: copy `skills/forecast-error-analysis/` into your agent's skills folder,
 The report script needs Python 3.10+:
 
 ```bash
-pip install -r skills/forecast-error-analysis/scripts/requirements.txt
+pip install -r skills/forecast-error-analysis/scripts/requirements.txt   # in a clone
+pip install -r .claude/skills/forecast-error-analysis/scripts/requirements.txt   # after npx install for Claude Code
 ```
+
+On macOS LightGBM needs OpenMP: `brew install libomp`.
 
 ## Use
 
@@ -58,7 +61,8 @@ guessed when not given. Useful options:
 | `--stated-score 0.91 --stated-metric mase` | checks that the table reproduces the score claimed for the model |
 | `--reference other.csv` | compares with forecasts of the same model made another way |
 | `--model-inputs price,promo` | input columns the model is said to use |
-| `--covariates a,b`, `--after-fact a,b` | extra columns to slice by; columns known only after the fact |
+| `--covariates a,b` | columns to keep as traits even if their names look after-the-fact (other columns are sliced anyway) |
+| `--after-fact a,b` | columns observed after the origin: left out of slices and models |
 | `--quantiles q10,q90` | coverage checks for interval forecasts |
 
 Output in `fea_out/`: `report.md` (for the reader), `report.json` (for tools), `worst_points.csv`.
@@ -74,7 +78,7 @@ models, and a status per finding (established / to confirm) from early origins, 
 
 It does not: see knowledge that is not in the table (events, closures, announcements), read history before
 the first origin unless given `--history`, catch leakage of future facts into the forecast, or catch slices
-built from the actual. The exit code is always 0; read the report. These limits are why the skill keeps the
+built from the actual. Once the report is written the exit code is 0 whatever it found; read the report. These limits are why the skill keeps the
 analyst (human or agent) in the loop.
 
 ## Layout
@@ -96,4 +100,4 @@ python -I -m pytest -q tests
 
 ## License
 
-Apache-2.0, see [LICENSE](LICENSE). Changes by version: [CHANGELOG.md](CHANGELOG.md).
+Copyright 2026 the forecast-error-analysis authors. Apache-2.0, see [LICENSE](LICENSE). Changes by version: [CHANGELOG.md](CHANGELOG.md).

@@ -2,7 +2,6 @@
 
 *One worked example of level, not a rule. Your data and errors will differ.*
 **Kind of case:** missing external information; the question is what is available at forecast time. **Outcome:** confirmed under an assumed forecast skill.
-Code: not published yet (study `06-external-data-availability`).
 
 **Data.** Daily electricity load for France (mean of hourly values, GW), 2015–2019, from Open Power System Data, and the daily population-weighted temperature (reanalysis, same source). Forecast each of the next 1–14 days from each daily origin.
 

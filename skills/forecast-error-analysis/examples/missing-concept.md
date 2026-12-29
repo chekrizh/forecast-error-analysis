@@ -2,7 +2,6 @@
 
 *One worked example of level, not a rule. Your data and errors will differ.*
 **Kind of case:** a variable is present, the concept is missing. **Outcome:** confirmed.
-Code: not published yet (study `04-missing-concept-price`).
 
 **Data.** M5 (Walmart): one store, FOODS and HOUSEHOLD, weekly sales of 860 items selling at least 10 a week on average, and their weekly shelf price. Forecast 1–4 weeks ahead; the target week's price is treated as known (a planned price).
 
@@ -63,7 +62,7 @@ The model does not see price *relative to the item's own reference*. Three forms
 On discovery, A brought zone WAPE 0.768 → 0.580; B (0.583) and C (0.579) added nothing, so **A was chosen on discovery**, before the test.
 
 ## 7. Prediction before the test
-Saved before the run (`PREDICTION.txt`): zone WAPE drops by about a quarter; outside within ±0.005; overall about 3–4% better; tuning fixes help the zone less, and the monotone constraint may hurt outside.
+Saved before the run (a prediction file): zone WAPE drops by about a quarter; outside within ±0.005; overall about 3–4% better; tuning fixes help the zone less, and the monotone constraint may hurt outside.
 
 ## 8. Held-out test
 On held-out origins the zone is 3.6% of rows and 5.7% of error.

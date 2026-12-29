@@ -80,7 +80,7 @@ knowledge; 7 Prediction before the test; 8 Held-out test; 9 What transfers (beat
 ## The bundled report script
 
 `scripts/fea_report.py` runs the mechanical checks of steps 1 and 4 the same way every
-time: stated score, forecast identity, overlap of windows, slices with fake-trait
+time (paths below are relative to this skill's folder): stated score, forecast identity, overlap of windows, slices with fake-trait
 (placebo) chance checks, sign and coverage, hot dates, worst points. It sets each
 finding's status (established / to confirm); you still read the worst cases and write
 the thesis yourself. Run it first, read `report.md`, then walk the contour:
@@ -305,8 +305,7 @@ for your case. Read them for the reasoning, not for a fix to copy.
   **Confirmed, smaller than predicted** for distance to the holiday; "conserve and
   redistribute" rejected.
 
-The code and run notes of the examples are not published yet;
-each example names its study.
+The code and run notes of the examples are not included in this repository.
 
 ## Where analyses usually stop short
 

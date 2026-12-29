@@ -3,10 +3,9 @@
 *One worked example of level, not a rule. Your data and errors will differ.*
 **Kind of case:** a weak segment with a wrong representation and missing analogues. **Outcome:** confirmed in direction, smaller than predicted; the gain survives when both models get the same tuning multipliers.
 Negative counterpart: `newcomers-negative.md` (the knowledge did not exist yet).
-Code: not published yet (study `15-newcomers-positive`).
 
-> **Hygiene.** The split was fixed by target date before any residual (`PLAN.txt`), the form was
-> chosen on discovery, and `PREDICTION.txt` was written before the held-out run, which was done
+> **Hygiene.** The split was fixed by target date before any residual (a plan file), the form was
+> chosen on discovery, and a prediction file was written before the held-out run, which was done
 > once for the baseline and the chosen model. Held-out numbers quoted in step 3 were computed after
 > that run. Minor look-ahead: the department median price used for the price tier spans the whole
 > period. This was the second dataset tried; the first (web page views) was dropped on a

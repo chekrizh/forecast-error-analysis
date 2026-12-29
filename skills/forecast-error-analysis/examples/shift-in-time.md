@@ -2,7 +2,6 @@
 
 *One worked example of level, not a rule. Your data and errors will differ.*
 **Kind of case:** volume falling on the wrong dates around events. **Outcome:** distance to the holiday confirmed, smaller than predicted (−5.5% in the zone); "pure redistribution" rejected.
-Code: not published yet (study `08-shift-in-time`).
 
 **Data.** M5 (Walmart), one state, FOODS, the 800 item-store series with the most sales in the last year (54% of the state's food volume). Daily sales 2011 to May 2016, a calendar of named events, and benefit-payment (SNAP) days, here days 1–10 of every month.
 

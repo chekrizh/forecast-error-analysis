@@ -211,7 +211,7 @@ def write(outdir, ctx_info, roles_txt, tests, fw, n_valid, hints, model_info, no
              + (f"; same partition, one finding with two names: {'; '.join(al)}" if al else "") + ".")
     ss = info["scale_sources"]
     L.append(f"- **Scale:** mean |seasonal difference| of the actual (lag {info['scale_season']}) on dates before "
-             "each origin, from this table: " + ", ".join(f"{pct(v)} of windows {k}" for k, v in ss.items())
+             "each origin, " + ("from this table and the history file: " if info.get("history") else "from this table: ") + ", ".join(f"{pct(v)} of windows {k}" for k, v in ss.items())
              + f". MASE all {f2(info['mase_all'], 3)}, early {f2(info['mase_early'], 3)}, late {f2(info['mase_late'], 3)}. "
              "Size of error is read after correcting for the series, the step and the forecast level.")
     L.append(f"- **Covariates:** {info['covariates_txt']}")

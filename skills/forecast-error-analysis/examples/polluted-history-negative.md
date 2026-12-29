@@ -3,7 +3,6 @@
 *One worked example of level, not a rule. Your data and errors will differ.*
 **Kind of case:** the fact is not demand. **Outcome:** partly confirmed, much smaller than predicted.
 Positive counterpart: `polluted-history-positive.md`. Lesson here: proving the history is polluted is not the end; the pollution was real and still not what limited the forecast.
-Code: not published yet (study `01-polluted-history`).
 
 **Data.** FreshRetailNet-50K: daily sales of fresh products, 4,000 random store-product series, 97 days. The data also marks the hours a product was out of stock. That mark is used **only to check** findings (shown as **[flag]**); every finding is first made from sales alone, because most data has no such mark.
 

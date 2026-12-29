@@ -2,11 +2,10 @@
 
 *One worked example of level, not a rule. Your data and errors will differ.*
 **Kind of case:** regime change; a one-off event learned as a season. **Outcome:** tie with tuning overall; knowledge wins in the zone, on holidays and once the level settles; tuning wins during the recovery.
-Code: not published yet (study `17-regime-change-clean`).
 
 > **Hygiene.** The split was fixed by target date before any residual (`SPLIT.txt`): discovery
 > targets up to 2021-06; held-out targets 2021-09 to 2023-06, in phase A (late recovery, to
-> 2022-06) and phase B (new normal, never evaluated before). `PREDICTION.txt` was written before
+> 2022-06) and phase B (new normal, never evaluated before). a prediction file was written before
 > the single held-out run. Caveats: about 17 variants were explored on discovery, so discovery
 > numbers are optimistic; the author had seen an earlier analysis covering targets up to 2022-06,
 > so phase A is not fully untouched in memory; phase B is.
