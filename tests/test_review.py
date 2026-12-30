@@ -162,6 +162,14 @@ def test_all_zero_actual_stops_with_a_message():
         raise AssertionError("expected SystemExit")
 
 
+def test_all_zero_series_in_the_middle_is_dropped_without_crash():
+    df, _ = make(S=4, O=3)
+    sids = sorted(df["id"].unique())
+    df.loc[df["id"] == sids[1], "actual"] = 0.0   # not the last series: leaves a hole in the series codes
+    rep, md = run(df, "zero_middle")
+    assert md and rep  # before the fix: IndexError in the slice labels
+
+
 def test_time_stamps_with_summer_time_offsets_keep_the_local_day():
     s = pd.Series(pd.date_range("2024-03-29", periods=5, freq="D", tz="Europe/Prague").astype(str))
     v, kind = parse_time(s)

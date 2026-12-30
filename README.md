@@ -68,6 +68,13 @@ guessed when not given. Useful options:
 Output in `fea_out/`: `report.md` (for the reader), `report.json` (for tools), `worst_points.csv`.
 `python -I fea_report.py --help` lists all options.
 
+## The stage around the skill and how it was validated
+
+The skill guides one analyst. [docs/stage/](docs/stage/README.md) describes the stage we built around it (analyst,
+one executor per hypothesis form, a fixed gate, a combo rule, a hidden test), with generic briefs for each role.
+[docs/validation-on-fev.md](docs/validation-on-fev.md) has the results on three public fev tasks: -2.5% to -13.3%
+on the hidden test on retail-like tasks, -0.6% on electricity prices, with null forms always in the noise.
+
 ## What the script does and does not do
 
 It does: input sanity (stated score, forecast identity, overlapping windows, units), comparison with the

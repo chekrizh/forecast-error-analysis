@@ -98,6 +98,19 @@ def main(argv=None):
         hist, info["history"] = X.load_history(read_any(a.history), a, R, series_cols, d, info, notes,
                                                event_cols=[c for c in rest if c not in series_cols])
     d = prep.scale_and_history(d, info, notes, hist)
+    # a series dropped above (undefined scale) leaves a hole in the sid codes; Ctx.S = max+1 and the label arrays
+    # (one per present sid) would then disagree. Re-code sid densely in d, the facts and the history.
+    kept = np.sort(d["sid"].unique())
+    if len(kept) and kept[-1] + 1 != len(kept):
+        recode = pd.Series(np.arange(len(kept)), index=kept)
+        d["sid"] = d["sid"].map(recode).to_numpy()
+        f = info["_facts"]
+        f = f[f["sid"].isin(kept)].copy()
+        f["sid"] = f["sid"].map(recode).to_numpy()
+        info["_facts"] = f
+        if hist is not None:
+            hist = hist[hist["sid"].isin(kept)].copy()
+            hist["sid"] = hist["sid"].map(recode).to_numpy()
     if len(d) == 0:
         raise SystemExit("no usable rows: the scale of every series is undefined (the actual is constant, e.g. all "
                          "zeros), so no scaled error can be computed")

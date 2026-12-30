@@ -4,7 +4,7 @@ Nothing here is tuned to a particular data set: every "is it bigger than chance"
 shuffled versions of the same data; these values only fix the level of the tests, sizes of bins and
 budgets of time.
 """
-VERSION = "fea-report 0.2.0"
+VERSION = "fea-report 0.2.1"
 
 THRESHOLDS = {
     "reps": 200,                 # shuffles per test (fixed seed)

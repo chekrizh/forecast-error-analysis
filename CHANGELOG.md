@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.1 (2026-12-30)
+
+- Fix: the report crashed (IndexError) when a series with a constant actual (e.g. all zeros) was not the last one;
+  series codes are now re-numbered after such series are dropped. Test:
+  `test_all_zero_series_in_the_middle_is_dropped_without_crash`.
+- Docs: `docs/stage/` (the stage around the skill, generic briefs for analyst, executor, test packaging, combo) and
+  `docs/validation-on-fev.md` (results on three public fev tasks).
+
 ## 0.2.0 (2026-12-29)
 
 Public release fixes: the Scale line names the history file when it was used; the history consistency check says "not checked" when the two files share no dates; tests clean their temp folder.
